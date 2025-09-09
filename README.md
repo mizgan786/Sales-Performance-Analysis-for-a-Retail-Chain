@@ -5,7 +5,6 @@ Tools & Technologies
 - **SQL** – Data extraction, cleaning, and transformation
 - **Excel** – Pivot tables, charts, and exploratory analysis
 - **Power BI** – Interactive dashboards and visualizations
-- **PPT/Word** – Final presentation and recommendation delivery
 
 ---
 
